@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simple Memo App</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app-container">
+        <header>
+            <h1>My Memos</h1>
+            <p>Write down your thoughts</p>
+        </header>
+
+        <main>
+            <div class="input-section glass-panel">
+                <textarea id="memo-input" placeholder="What's on your mind?..." rows="3"></textarea>
+                <button id="add-btn">Add Memo</button>
+            </div>
+
+            <div class="memos-container" id="memos-container">
+                <!-- Memos will be dynamically added here -->
+            </div>
+        </main>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
